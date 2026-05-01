@@ -1,10 +1,12 @@
 :root {
   /* Cores principais */
-  --color-primary: #2563eb;
+  --color-primary: #3525CD;
   --color-primary-hover: #1d4ed8;
+  --color-secondary: #505F76;
+  --color-tertiary: #006C63;
 
   /* Fundo */
-  --color-background: #f5f7fb;
+  --color-background: #FCF8FF;
   --color-surface: #ffffff;
 
   /* Textos */
@@ -22,6 +24,7 @@
   /* Sombras */
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-bg: #1e00a5;
 
   /* Bordas arredondadas */
   --radius-sm: 8px;
@@ -46,64 +49,54 @@ code {
     monospace;
 }
 
-*{
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
+/* #region SideBar Styles */
+.sidebar {
+  width: 200px;
+  background-color: var(--color-);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  height: 100dvh;
+  overflow-y: auto;
 }
-
-.app-container {
-  display: flex;
-  width: 100%;
-  max-width: 600px;
-}
-
-h1 {
-  margin-bottom: 20px;
+.sidebar h2 {
+  margin-top: 0;
   color: var(--color-primary);
 }
-
-.container {
-  background-color: var(--color-surface);
-  padding: 20px;
-  border-radius: 5px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  display: flex;
-  flex-direction: column;
-  align-items: center
-}
-
-.task-list {
+.sidebar ul {
   list-style: none;
-  width: 300px;
+  padding: 0;
 }
-
-.task-item {
+.sidebar li {
+  margin: 10px 0;
+}
+.sidebar a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+.sidebar a:hover {
+  color: var(--color-primary);
+}
+.sidebar .active {
+  color: var(--color-primary);
+}
+.sidebar .nav-item {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 10px;
-  margin-bottom: 10px;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: 5px;
-  width: 100%;
-}
-
-.task-item-text {
-  font-size: 16px;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
   color: var(--color-text);
 }
 
-.task-item-button {
-  padding: 5px 10px;
-  background-color: var(--color-danger);
-  color: var(--color-surface);
-  border: none;
-  border-radius: 3px;
-  cursor: pointer;
-}
-.task-item-button:hover {
-  background-color: var(--color-danger);
-}
+.sidebar .nav-item svg{
+  font-size: 22px;
+} 
 
+
+.sidebar .nav-item:has(.active) {
+  color: var(--color-primary);
+  font-weight: bold;
+  background: var(--color-background);  
+  border-left: 3px solid var(--color-primary);
+}
+/* #endregion */

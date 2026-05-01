@@ -1,71 +1,115 @@
-# Getting Started with Create React App
+# 📋 Aplicação de Tarefas
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Uma aplicação web desenvolvida em React para gerenciamento de tarefas, permitindo adicionar, editar, visualizar e excluir tarefas de forma simples e organizada.
 
-## Available Scripts
+Este projeto foi desenvolvido como parte das atividades práticas da certificação do curso **DevStart**.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+# 🚀 Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* React
+* React Router DOM
+* Context API
+* Hooks (`useState`, `useEffect`, `useContext`)
+* LocalStorage
+* CSS3
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+# 🎯 Funcionalidades
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+✅ Adicionar tarefas
+✅ Editar tarefas
+✅ Excluir tarefas
+✅ Persistência de dados com LocalStorage
+✅ Navegação entre páginas com React Router
+✅ Gerenciamento global de estado com Context API
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# 📂 Estrutura do Projeto
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+src/
+│
+├── components/
+├── context/
+├── pages/
+├── styles/
+├── App.js
+└── main.js
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+# ▶️ Como Executar o Projeto
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 1. Clone o repositório
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone https://github.com/SEU-USUARIO/aplicacao-de-tarefas.git
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 2. Acesse a pasta
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd aplicacao-de-tarefas
+```
 
-## Learn More
+## 3. Instale as dependências
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 4. Execute o projeto
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+O projeto será iniciado em:
 
-### Analyzing the Bundle Size
+```bash
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+# 💾 Persistência de Dados
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+As tarefas são armazenadas utilizando o `localStorage`, permitindo que os dados permaneçam salvos mesmo após atualizar ou fechar o navegador.
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# 🎓 Sobre o Projeto
 
-### Deployment
+Este projeto foi desenvolvido como prática de desenvolvimento Front-End utilizando React, durante o processo de certificação do curso **DevStart**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+O objetivo foi aplicar conceitos fundamentais de:
 
-### `npm run build` fails to minify
+* Componentização
+* Gerenciamento de estado
+* Navegação entre páginas
+* Context API
+* Persistência de dados
+* Boas práticas em React
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# aplicacao-de-tarefas
+---
+
+# 📸 Preview
+
+Adicione aqui imagens ou GIFs do projeto.
+
+Exemplo:
+
+```md
+![Preview do Projeto](./src/assets/preview.png)
+```
+
+---
+
+# 📄 Licença
+
+Este projeto foi desenvolvido apenas para fins educacionais.
