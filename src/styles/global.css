@@ -1,0 +1,109 @@
+:root {
+  /* Cores principais */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+
+  /* Fundo */
+  --color-background: #f5f7fb;
+  --color-surface: #ffffff;
+
+  /* Textos */
+  --color-text: #1e293b;
+  --color-text-light: #64748b;
+
+  /* Bordas */
+  --color-border: #dbe3ec;
+
+  /* Estados */
+  --color-success: #22c55e;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+  /* Bordas arredondadas */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Transições */
+  --transition-default: 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+.container {
+  background-color: var(--color-surface);
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center
+}
+
+.task-list {
+  list-style: none;
+  width: 300px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  width: 100%;
+}
+
+.task-item-text {
+  font-size: 16px;
+  color: var(--color-text);
+}
+
+.task-item-button {
+  padding: 5px 10px;
+  background-color: var(--color-danger);
+  color: var(--color-surface);
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.task-item-button:hover {
+  background-color: var(--color-danger);
+}
+
