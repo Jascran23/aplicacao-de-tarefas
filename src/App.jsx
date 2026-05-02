@@ -11,12 +11,16 @@ const App = () => {
   return (
     <Router>
       <TaskProvider>
+        <div className='container-app'>
         <SideBar />
-
-        <Routes>
-          <Route exact path="/" component={Home} />
-          <Route path="/add-task" component={AddTask} />
-        </Routes>
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/add-task" element={<AddTask />} />
+            <Route path="/add-task/:id" element={<AddTask />} />
+          </Routes>
+        </main>
+        </div>
       </TaskProvider>
     </Router>
   );

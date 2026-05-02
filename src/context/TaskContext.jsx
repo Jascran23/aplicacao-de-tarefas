@@ -3,12 +3,11 @@ import React, { createContext, useState, useEffect } from 'react';
 export const TaskContext = createContext();
 
 export const TaskProvider = ({ children }) => {
-  const [tasks, setTasks] = useState([]);
-
-  useEffect(() => {
-    const storedTasks = JSON.parse(localStorage.getItem('tasks')) || [];
-    setTasks(storedTasks);
-  }, []);
+  const [tasks, setTasks] = useState(() => {
+    const storedTasks = localStorage.getItem('tasks');
+    return storedTasks ? JSON.parse(storedTasks) : [];
+  });
+  const [completedTasks, setCompletedTasks] = useState([]);
 
   useEffect(() => {
     localStorage.setItem('tasks', JSON.stringify(tasks));
@@ -22,12 +21,27 @@ export const TaskProvider = ({ children }) => {
     setTasks(tasks.filter(task => task.id !== taskId));
   };
 
+  const completedTask = (taskCompleted) => {
+    setTasks(tasks.filter(task => task.id !== taskCompleted.id));
+    setCompletedTasks([...completedTasks, taskCompleted]);
+  };
+
   const editTask = (updatedTask) => {
     setTasks(tasks.map(task => (task.id === updatedTask.id ? updatedTask : task)));
   };
 
+  const values = {
+    tasks,
+    addTask,
+    removeTask,
+    completedTask,
+    completedTasks,
+    editTask,
+  };
+
+
   return (
-    <TaskContext.Provider value={{ tasks, addTask, removeTask, editTask }}>
+    <TaskContext.Provider value={values}>
       {children}
     </TaskContext.Provider>
   );
