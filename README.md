@@ -1,115 +1,159 @@
-# 📋 Aplicação de Tarefas
+# 📝 Aplicação de Tarefas
 
-Uma aplicação web desenvolvida em React para gerenciamento de tarefas, permitindo adicionar, editar, visualizar e excluir tarefas de forma simples e organizada.
-
-Este projeto foi desenvolvido como parte das atividades práticas da certificação do curso **DevStart**.
+Projeto desenvolvido como parte das atividades práticas da certificação do curso DevStart, utilizando React, Context API, Hooks e React Router.
 
 ---
 
-# 🚀 Tecnologias Utilizadas
+## 📸 Preview do Projeto
 
-* React
-* React Router DOM
-* Context API
-* Hooks (`useState`, `useEffect`, `useContext`)
-* LocalStorage
-* CSS3
+### Página Inicial
+![Home](./src/assets/home-preview.png)
 
----
-
-# 🎯 Funcionalidades
-
-✅ Adicionar tarefas
-✅ Editar tarefas
-✅ Excluir tarefas
-✅ Persistência de dados com LocalStorage
-✅ Navegação entre páginas com React Router
-✅ Gerenciamento global de estado com Context API
+### Página de Adicionar Tarefa
+![Add Task](./src/assets/add-task-preview.png)
 
 ---
 
-# 📂 Estrutura do Projeto
+## 🚀 Sobre o Projeto
+
+A Aplicação de Tarefas é um sistema simples de gerenciamento de tarefas (To-Do List), permitindo:
+
+- ✅ Adicionar tarefas
+- ✏️ Editar tarefas
+- 🗑️ Excluir tarefas
+- ✔️ Marcar tarefas como concluídas
+- 💾 Persistência de dados utilizando LocalStorage
+- 🔄 Navegação entre páginas utilizando React Router
+
+---
+
+## 🎨 Design da Interface
+
+O design da interface foi criado utilizando a IA Google Stitch, recebendo posteriormente adaptações, melhorias visuais e implementação manual no código.
+
+Toda a construção da aplicação, lógica, componentização e integração em React foram desenvolvidas manualmente.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- React
+- React Router DOM
+- Context API
+- Hooks (useState, useEffect, useContext)
+- LocalStorage
+- React Icons
+- CSS3
+
+---
+
+## 📂 Estrutura do Projeto
 
 ```bash
 src/
-│
 ├── components/
+│   └── SideBar.jsx
+│
 ├── context/
+│   └── TaskContext.jsx
+│
 ├── pages/
+│   ├── Home.jsx
+│   └── AddTask.jsx
+│
 ├── styles/
+│   └── global.css
+│
 ├── App.js
-└── main.js
+└── index.js
 ```
 
 ---
 
-# ▶️ Como Executar o Projeto
+## ⚙️ Funcionalidades
 
-## 1. Clone o repositório
+### 🏠 Home
+- Visualização das tarefas
+- Dashboard com:
+  - Tarefas pendentes
+  - Tarefas concluídas
+  - Total de tarefas
+- Exclusão de tarefas
+- Marcação de tarefas concluídas
+- Edição de tarefas
 
-```bash
-git clone https://github.com/SEU-USUARIO/aplicacao-de-tarefas.git
+### ➕ Adicionar Tarefa
+- Cadastro de nova tarefa
+- Edição de tarefa existente
+- Validação de formulário
+
+---
+
+## 💾 Persistência de Dados
+
+As tarefas são armazenadas no navegador utilizando:
+
+```javascript
+localStorage
 ```
 
-## 2. Acesse a pasta
+Isso permite manter os dados salvos mesmo após atualizar a página.
+
+---
+
+## ▶️ Como Executar o Projeto
+
+### Clone o repositório
+
+```bash
+git clone https://github.com/Jascran23/aplicacao-de-tarefas.git
+```
+
+### Entre na pasta
 
 ```bash
 cd aplicacao-de-tarefas
 ```
 
-## 3. Instale as dependências
+### Instale as dependências
 
 ```bash
 npm install
 ```
 
-## 4. Execute o projeto
+### Execute o projeto
 
 ```bash
 npm start
 ```
 
-O projeto será iniciado em:
+---
 
-```bash
-http://localhost:3000
-```
+## 🌐 Rotas da Aplicação
+
+| Página | Rota |
+|---|---|
+| Home | `/` |
+| Adicionar tarefa | `/add-task` |
+| Editar tarefa | `/add-task/:id` |
 
 ---
 
-# 💾 Persistência de Dados
+## 📚 Aprendizados
 
-As tarefas são armazenadas utilizando o `localStorage`, permitindo que os dados permaneçam salvos mesmo após atualizar ou fechar o navegador.
+Durante o desenvolvimento deste projeto foram praticados:
 
----
-
-# 🎓 Sobre o Projeto
-
-Este projeto foi desenvolvido como prática de desenvolvimento Front-End utilizando React, durante o processo de certificação do curso **DevStart**.
-
-O objetivo foi aplicar conceitos fundamentais de:
-
-* Componentização
-* Gerenciamento de estado
-* Navegação entre páginas
-* Context API
-* Persistência de dados
-* Boas práticas em React
+- Estruturação de aplicações React
+- Componentização
+- Gerenciamento global de estado
+- Navegação com React Router
+- Manipulação de formulários
+- Persistência de dados
+- Boas práticas de organização de código
 
 ---
 
-# 📸 Preview
+## 👨‍💻 Autor
 
-Adicione aqui imagens ou GIFs do projeto.
-
-Exemplo:
-
-```md
-![Preview do Projeto](./src/assets/preview.png)
-```
-
----
-
-# 📄 Licença
-
-Este projeto foi desenvolvido apenas para fins educacionais.
+Desenvolvido por Jean Carlos  
+Projeto acadêmico desenvolvido para a certificação DevStart.
