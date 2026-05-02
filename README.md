@@ -14,6 +14,10 @@ Projeto desenvolvido como parte das atividades práticas da certificação do cu
 
 ---
 
+### Preview do Projeto
+
+- Preview Site: [Solution Page](https://aplicacao-de-tarefas-phi.vercel.app/)
+
 ## 🚀 Sobre o Projeto
 
 A Aplicação de Tarefas é um sistema simples de gerenciamento de tarefas (To-Do List), permitindo:
