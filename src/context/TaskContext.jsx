@@ -7,11 +7,18 @@ export const TaskProvider = ({ children }) => {
     const storedTasks = localStorage.getItem('tasks');
     return storedTasks ? JSON.parse(storedTasks) : [];
   });
-  const [completedTasks, setCompletedTasks] = useState([]);
+  const [completedTasks, setCompletedTasks] = useState(() => {
+    const storedCompleted = localStorage.getItem('completedTasks');
+    return storedCompleted ? JSON.parse(storedCompleted) : [];
+  });
 
   useEffect(() => {
     localStorage.setItem('tasks', JSON.stringify(tasks));
   }, [tasks]);
+
+  useEffect(() => {
+    localStorage.setItem('completedTasks', JSON.stringify(completedTasks));
+  }, [completedTasks]);
 
   const addTask = (task) => {
     setTasks([...tasks, task]);
